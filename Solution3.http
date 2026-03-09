@@ -1,0 +1,6 @@
+@Solution3_HostAddress = http://localhost:5287
+
+GET {{Solution3_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
